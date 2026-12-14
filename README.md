@@ -33,3 +33,5 @@ Contributions are welcome when they align with the spirit of the repository:
 - Document enough context so others can continue the work.
 
 This project exists to support exploration, teaching, and continuous improvement through simulation.
+
+- [Lipid Self-Assembly Studio](https://juanjosecas.github.io/simulators/lipid-self-assembly/)
