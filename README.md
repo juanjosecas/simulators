@@ -1,5 +1,7 @@
 # Simulators Repository
 
+**Website:** https://juanjosecas.github.io/simulators/
+
 This repository brings together small simulation projects built to explore scientific and technical ideas in a practical way.
 
 The main purpose of this space is experimentation. Each simulator is a focused environment where an idea can be tested, visualized, and improved through iteration. The projects are independent, but they share the same intention: turning abstract concepts into something interactive and understandable.
@@ -12,11 +14,13 @@ Each top-level folder contains a simulator or related resource.
 
 Current examples include:
 
-- `electrophoresis_sim`
-- `amino-acid-speciation`
-- `liquid_extraction_simulator`
-- `pk-simulator`
-- `tlc_simulator`
+- [electrophoresis_sim](https://juanjosecas.github.io/simulators/electrophoresis_sim/)
+- [amino-acid-speciation](https://juanjosecas.github.io/simulators/amino-acid-speciation/)
+- [liquid_extraction_simulator](https://juanjosecas.github.io/simulators/liquid_extraction_simulator/)
+- [pk-simulator](https://juanjosecas.github.io/simulators/pk-simulator/)
+- [tlc_simulator](https://juanjosecas.github.io/simulators/tlc_simulator/)
+
+- [Bacterial Dynamics Studio](https://juanjosecas.github.io/simulators/bacterial-dynamics/)
 
 ## Contribution and Evolution
 
