@@ -35,3 +35,5 @@ Contributions are welcome when they align with the spirit of the repository:
 This project exists to support exploration, teaching, and continuous improvement through simulation.
 
 - [Lipid Self-Assembly Studio](https://juanjosecas.github.io/simulators/lipid-self-assembly/)
+
+- [Molecular Vibrations Studio](https://juanjosecas.github.io/simulators/molecular-vibrations/)
