@@ -22,6 +22,8 @@ Current examples include:
 
 - [Bacterial Dynamics Studio](https://juanjosecas.github.io/simulators/bacterial-dynamics/)
 
+- [Cell Migration Studio — Scratch Assay](https://juanjosecas.github.io/simulators/cell-migration-studio/)
+
 ## Contribution and Evolution
 
 Contributions are welcome when they align with the spirit of the repository:
